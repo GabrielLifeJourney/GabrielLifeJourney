@@ -1,10 +1,19 @@
-<div align="center">
+<div align="left">
 
-# Gabriel Silva
+<table>
+  <tr>
+    <td valign="middle" style="border: none;">
+      <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=36&pause=1000&color=00C853&width=390&height=55&vCenter=true&lines=Gabriel+Silva" alt="Gabriel Silva" />
+    </td>
+    <td valign="middle" style="border: none;">
+      <img src="https://api.iconify.design/lucide/brain-circuit.svg?color=%2300C853" width="38" height="38" alt="Brain Circuit" />
+    </td>
+  </tr>
+</table>
 
-### Backend Development | Java • Go (Golang)
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1600&color=00C853&width=650&height=35&vCenter=true&lines=Building+Intelligence.+Shaping+Tomorrow.;Beyond+Code.+Into+Intelligence." alt="Building Intelligence. Shaping Tomorrow. Beyond Code. Into Intelligence." />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=00C853&center=true&vCenter=true&width=600&lines=Backend+Development;Java+%7C+Go+%28Golang%29;Software+Engineering" alt="Backend Development" />
+<p>Java • Go (Golang) • Software Engineering • Artificial Intelligence</p>
 
 <a href="https://github.com/GabrielLifeJourney">
   <img src="https://img.shields.io/badge/GitHub-GabrielLifeJourney-181717?style=for-the-badge&logo=github" alt="GitHub" />
