@@ -1,0 +1,102 @@
+
+<div align="center">
+
+# Gabriel Silva
+
+### Backend Development | Java • Go (Golang)
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=00C853&center=true&vCenter=true&width=600&lines=Backend+Development;Java+%7C+Go+%28Golang%29;Software+Engineering" alt="Backend Development" />
+
+<a href="https://github.com/GabrielLifeJourney">
+  <img src="https://img.shields.io/badge/GitHub-GabrielLifeJourney-181717?style=for-the-badge&logo=github" alt="GitHub" />
+</a>
+<a href="https://www.linkedin.com/in/gabriel-silva-15271444a/">
+  <img src="https://img.shields.io/badge/LinkedIn-Gabriel%20Silva-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn" />
+</a>
+
+</div>
+
+---
+
+## About
+
+Back-end developer focused on Java and Go (Golang), interested in Software Engineering and building efficient, well-structured software solutions.
+
+I use practical projects and exercises to strengthen my programming foundations, improve my problem-solving skills, and develop good software engineering practices.
+
+## Tech Stack
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=java,go,git,github,idea,vscode&theme=dark" alt="Technology stack" />
+
+</div>
+
+| Category | Technologies and Knowledge |
+|---|---|
+| Languages | Java • Go (Golang) |
+| Back-end | HTTP • REST API fundamentals |
+| Programming | Logic • Object-Oriented Programming |
+| Quality | Automated testing • Error handling |
+| Tools | Git • GitHub • IntelliJ IDEA • VS Code |
+
+## GitHub Dashboard
+
+<div align="center">
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=GabrielLifeJourney&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub statistics" />
+
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=GabrielLifeJourney&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages" />
+
+</div>
+
+## Practical Experience
+
+**AceleraHub — FastApply Project**
+
+Participation in practical back-end development activities using Go (Golang).
+
+- HTTP request processing.
+- Panic Recovery implementation.
+- Request headers and bodies handling.
+- Automated tests.
+- Code validation using Go ecosystem tools.
+- Version control with Git and GitHub.
+
+## Featured Projects
+
+<div align="center">
+
+<a href="https://github.com/GabrielLifeJourney/My-Studying-Java">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=GabrielLifeJourney&repo=My-Studying-Java&theme=tokyonight&hide_border=true" alt="My Studying Java" />
+</a>
+
+<a href="https://github.com/GabrielLifeJourney/My-Studying-Go">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=GabrielLifeJourney&repo=My-Studying-Go&theme=tokyonight&hide_border=true" alt="My Studying Go" />
+</a>
+
+</div>
+
+## Career Objective
+
+Seeking my first professional opportunity as a Back-end Developer, where I can apply my knowledge, contribute to a development team, and continue growing through real-world software engineering experience.
+
+---
+
+<div align="center">
+
+## Contact
+
+<a href="https://www.linkedin.com/in/gabriel-silva-15271444a/">
+  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn" />
+</a>
+
+<a href="https://github.com/GabrielLifeJourney">
+  <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github" alt="GitHub" />
+</a>
+
+<br />
+
+<sub>Building knowledge, one implementation at a time.</sub>
+
+</div>
