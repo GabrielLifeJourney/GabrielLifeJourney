@@ -17,8 +17,6 @@
 
 ---
 
-## About
-
 Back-end developer focused on Java and Go (Golang), interested in Software Engineering and building efficient, well-structured software solutions.
 
 I use practical projects and exercises to strengthen my programming foundations, improve my problem-solving skills, and develop good software engineering practices.
@@ -31,13 +29,40 @@ I use practical projects and exercises to strengthen my programming foundations,
 
 </div>
 
-| Category | Technologies and Knowledge |
-|---|---|
-| Languages | Java • Go (Golang) |
-| Back-end | HTTP • REST API fundamentals |
-| Programming | Logic • Object-Oriented Programming |
-| Quality | Automated testing • Error handling |
-| Tools | Git • GitHub • IntelliJ IDEA • VS Code |
+<div align="center">
+
+<table align="center">
+  <thead>
+    <tr>
+      <th>Category</th>
+      <th>Technologies and Knowledge</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Languages</td>
+      <td>Java • Go (Golang)</td>
+    </tr>
+    <tr>
+      <td>Back-end</td>
+      <td>HTTP • REST API fundamentals</td>
+    </tr>
+    <tr>
+      <td>Programming</td>
+      <td>Logic • Object-Oriented Programming</td>
+    </tr>
+    <tr>
+      <td>Quality</td>
+      <td>Automated testing • Error handling</td>
+    </tr>
+    <tr>
+      <td>Tools</td>
+      <td>Git • GitHub • IntelliJ IDEA • VS Code</td>
+    </tr>
+  </tbody>
+</table>
+
+</div>
 
 ## AI Tools
 
