@@ -149,6 +149,10 @@ Seeking my first professional opportunity as a Back-end Developer, where I can a
   <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github" alt="GitHub" />
 </a>
 
+<a href="https://wa.me/5513996106027">
+  <img src="https://img.shields.io/badge/WhatsApp-Contact-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" />
+</a>
+
 <br />
 
 <sub>Building knowledge, one implementation at a time.</sub>
