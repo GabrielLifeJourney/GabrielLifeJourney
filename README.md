@@ -13,6 +13,12 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1600&color=00C853&width=650&height=35&vCenter=true&lines=Building+Intelligence.+Shaping+Tomorrow.;Beyond+Code.+Into+Intelligence." alt="Building Intelligence. Shaping Tomorrow. Beyond Code. Into Intelligence." />
 
+</div>
+
+<hr />
+
+<div align="center">
+
 ### Backend Development | Java • Go (Golang)
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=00C853&center=true&vCenter=true&width=600&lines=Backend+Development;Java+%7C+Go+%28Golang%29;Software+Engineering" alt="Backend Development" />
