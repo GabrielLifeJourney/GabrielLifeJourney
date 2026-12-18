@@ -13,7 +13,9 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1600&color=00C853&width=650&height=35&vCenter=true&lines=Building+Intelligence.+Shaping+Tomorrow.;Beyond+Code.+Into+Intelligence." alt="Building Intelligence. Shaping Tomorrow. Beyond Code. Into Intelligence." />
 
-<p>Java • Go (Golang) • Software Engineering • Artificial Intelligence</p>
+### Backend Development | Java • Go (Golang)
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=00C853&center=true&vCenter=true&width=600&lines=Backend+Development;Java+%7C+Go+%28Golang%29;Software+Engineering" alt="Backend Development" />
 
 <a href="https://github.com/GabrielLifeJourney">
   <img src="https://img.shields.io/badge/GitHub-GabrielLifeJourney-181717?style=for-the-badge&logo=github" alt="GitHub" />
