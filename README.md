@@ -26,6 +26,9 @@
 <a href="https://github.com/GabrielLifeJourney">
   <img src="https://img.shields.io/badge/GitHub-GabrielLifeJourney-181717?style=for-the-badge&logo=github" alt="GitHub" />
 </a>
+<a href="https://wa.me/5513996106027">
+  <img src="https://img.shields.io/badge/WhatsApp-Contact-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" />
+</a>
 <a href="https://www.linkedin.com/in/gabriel-silva-15271444a/">
   <img src="https://img.shields.io/badge/LinkedIn-Gabriel%20Silva-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn" />
 </a>
