@@ -41,6 +41,30 @@ Back-end developer focused on Java and Go (Golang), interested in Software Engin
 
 I use practical projects and exercises to strengthen my programming foundations, improve my problem-solving skills, and develop good software engineering practices.
 
+## GitHub Dashboard
+
+<div align="center">
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=GabrielLifeJourney&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub statistics" />
+
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=GabrielLifeJourney&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages" />
+
+</div>
+
+## Future-Ready Projects
+
+<div align="center">
+
+<a href="https://github.com/GabrielLifeJourney/My-Studying-Java">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=GabrielLifeJourney&repo=My-Studying-Java&theme=tokyonight&hide_border=true" alt="My Studying Java" />
+</a>
+
+<a href="https://github.com/GabrielLifeJourney/My-Studying-Go">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=GabrielLifeJourney&repo=My-Studying-Go&theme=tokyonight&hide_border=true" alt="My Studying Go" />
+</a>
+
+</div>
+
 ## Tech Stack
 
 <div align="center">
@@ -94,16 +118,6 @@ I use practical projects and exercises to strengthen my programming foundations,
 
 </div>
 
-## GitHub Dashboard
-
-<div align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=GabrielLifeJourney&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub statistics" />
-
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=GabrielLifeJourney&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages" />
-
-</div>
-
 ## Practical Experience
 
 **AceleraHub — FastApply Project**
@@ -116,20 +130,6 @@ Participation in practical back-end development activities using Go (Golang).
 - Automated tests.
 - Code validation using Go ecosystem tools.
 - Version control with Git and GitHub.
-
-## Featured Projects
-
-<div align="center">
-
-<a href="https://github.com/GabrielLifeJourney/My-Studying-Java">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=GabrielLifeJourney&repo=My-Studying-Java&theme=tokyonight&hide_border=true" alt="My Studying Java" />
-</a>
-
-<a href="https://github.com/GabrielLifeJourney/My-Studying-Go">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=GabrielLifeJourney&repo=My-Studying-Go&theme=tokyonight&hide_border=true" alt="My Studying Go" />
-</a>
-
-</div>
 
 ## Career Objective
 
